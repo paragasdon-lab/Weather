@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>5-Day Weather Forecaster</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video id="bgMainDay" class="bg-video-global" autoplay muted playsinline src="sun.mp4" aria-hidden="true"></video>
+  <video id="bgMainNight" class="bg-video-global" autoplay muted playsinline src="moon.mp4" aria-hidden="true"></video>
+  <div class="tv">
+    <div class="screen">
+      <main class="container">
+        <h1>5-Day Weather Forecaster</h1>
+
+        <div class="controls">
+          <input id="cityInput" type="search" placeholder="Enter city (e.g. London)" aria-label="City name" />
+          <select id="unitSelect" aria-label="Select units">
+            <option value="C">Celsius (°C)</option>
+            <option value="F">Fahrenheit (°F)</option>
+          </select>
+          <button id="searchBtn">Search</button>
+          <button id="locBtn">Use My Location</button>
+          <button id="themeToggle" class="toggle" aria-pressed="false">Night</button>
+        </div>
+
+        <div id="status" class="status">Enter a city or use your location.</div>
+
+        <section id="forecast" class="forecast"></section>
+
+        <footer class="footer">Data from OpenWeatherMap API</footer>
+      </main>
+    </div>
+    <div class="stand" aria-hidden="true"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
